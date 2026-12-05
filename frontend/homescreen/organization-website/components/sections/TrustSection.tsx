@@ -84,7 +84,7 @@ export default function TrustSection() {
         {/* Link */}
         <div className="flex lg:justify-end">
           <a
-            href="/impact"
+            href="/our-work"
             className="inline-flex items-center gap-2 rounded-full bg-[#073d29] px-5 py-3 text-xs font-semibold text-white transition-colors hover:bg-[#0b5038]"
           >
             Our Impact

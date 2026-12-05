@@ -205,7 +205,7 @@ export default function FeaturedCampaignsSection() {
             {/* Campaign buttons */}
             <div className="mt-6 flex flex-wrap items-center gap-4">
               <a
-                href="#donate"
+                href="/donate"
                 className="inline-flex items-center justify-center rounded-full bg-[#d2b166] px-5 py-3 text-xs font-semibold text-[#073d29] transition hover:bg-[#c4a052]"
               >
                 Donate to This Campaign
